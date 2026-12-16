@@ -3,8 +3,8 @@ openai-whisper>=20240930   # speech-to-text; installs PyTorch
 PyYAML>=6.0
 numpy>=1.24
 openai>=1.40               # OpenAI or any OpenAI-compatible server (Ollama, LM Studio, Gemini)
-scikit-learn>=1.3          # clustering step
-jinja2>=3.1                # HTML preview step
+scikit-learn>=1.5.0        # clustering step
+jinja2>=3.1.6              # HTML preview step
 pandas>=1.5                # quality metrics step
 
 # Cluster only: also `pip install mpi4py` (see cluster/README.md)
